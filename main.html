@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mon site sur les animaux</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Mon avis sur les animaux (ᗒᗜᗕ)՛̵̖ </h1>
+
+    <!-- Boutons onglets -->
+    <div class="tabs">
+        <button onclick="openTab('koala')">Koala</button>
+        <button onclick="openTab('panda')">Panda</button>
+        <button onclick="openTab('chat')">Chat</button>
+    </div>
+
+    <!-- Onglet Koala -->
+    <div id="koala" class="tabcontent">
+
+        <h2>Les Koalas</h2>
+
+        <p>
+            Les Koalas c'est trop bien ça mangent des feuilles
+            et ça dort toute la journée (づ｡◕‿‿◕｡)づ
+        </p>
+
+        
+        
+
+        <!-- Photos -->
+
+        <div class="polaroid">
+            <img src="img/Koala.jpg" alt="koala">
+
+            <div class="container">
+                <p>Koala</p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="polaroid">
+            <img src="img/Koala2.jpg" alt="deuxieme koala">
+
+            <div class="container">
+                <p>deuxieme Koala !</p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="polaroid">
+            <img src="img/Koala3.jpg" alt="koala3">
+
+            <div class="container">
+                <p>jamais 2 sans 3 ＼（^０＾）／</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Onglet Panda -->
+    <div id="panda" class="tabcontent">
+
+        <h2>Les Pandas</h2>
+
+        <p>
+            Les pandas c'est super ça mange du bambou
+            et ça fait du kung-fu (づ｡◕‿‿◕｡)づ
+        </p>
+
+
+        
+
+        <!-- Photos -->
+
+        <div class="polaroid">
+            <img src="img/panda.jpg" alt="panda">
+
+            <div class="container">
+                <p>Panda</p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="polaroid">
+            <img src="img/Panda2.jpg" alt="panda">
+
+            <div class="container">
+                <p>un autre panda !</p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="polaroid">
+            <img src="img/Pandaroux3.jpg" alt="panda roux">
+
+            <div class="container">
+                <p>une autre variante de panda</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Onglet Chat -->
+    <div id="chat" class="tabcontent">
+
+        <h2>Les Chats</h2>
+
+        <p>
+            Les chats c'est trop mignon,
+            j'en ai un à la maison (づ｡◕‿‿◕｡)づ
+        </p>
+
+
+
+        <!-- Photos -->
+
+        <div class="polaroid">
+            <img src="img/chat.jpg" alt="chat">
+
+            <div class="container">
+                <p>Chat</p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="polaroid">
+            <img src="img/chat2.jpg" alt="chat">
+
+            <div class="container">
+                <p>un autre chat</p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="polaroid">
+            <img src="img/chat3.jpg" alt="chat">
+
+            <div class="container">
+                <p>encore un chat !!!</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+
+        function openTab(tabId) {
+
+            let contents = document.querySelectorAll(".tabcontent");
+
+            contents.forEach(content => {
+                content.style.display = "none";
+            });
+
+            document.getElementById(tabId).style.display = "block";
+        }
+
+        openTab("koala");
+
+
+
+        
+
+    </script>
+
+</body>
+
+</html>

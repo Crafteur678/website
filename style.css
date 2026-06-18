@@ -1,0 +1,81 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(255, 201, 251);
+    font-family: Verdana, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    background-color: rgb(216, 174, 255);
+    color: rgb(200, 0, 211);
+    padding: 20px;
+    margin: 0;
+}
+
+h2 {
+    color: rgba(255, 0, 234, 0.42);
+}
+
+p {
+    color: rgba(1, 1, 1, 0.7);
+}
+
+/* Boutons onglets */
+
+.tabs {
+    margin-top: 20px;
+}
+
+.tabs button {
+    padding: 12px 20px;
+    border: none;
+    background-color: rgb(216, 174, 255);
+    cursor: pointer;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    background-color: rgb(200, 0, 211);
+    color: white;
+}
+
+/* Contenu onglets */
+
+.tabcontent {
+    display: none;
+    padding: 20px;
+}
+
+
+
+
+/* Polaroid */
+
+.polaroid {
+    width: 25%;
+    background-color: white;
+    margin: 20px auto;
+    padding: 10px;
+
+    box-shadow:
+    0 4px 8px rgba(0,0,0,0.2),
+    0 6px 20px rgba(0,0,0,0.19);
+
+    border-radius: 10px;
+}
+
+.polaroid img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.container {
+    padding: 10px;
+}
